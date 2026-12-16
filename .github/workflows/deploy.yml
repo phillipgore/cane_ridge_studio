@@ -24,9 +24,8 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+      # Served from the root of caneridgestudio.com, so no BASE_PATH is set.
       - run: npm run build
-        env:
-          BASE_PATH: '/${{ github.event.repository.name }}'
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build
