@@ -1,4 +1,6 @@
 <script>
+    import { base } from '$app/paths';
+
     /**
      * @typedef {Object} Props
      * @property {string} [supertitle] Small text above the title; empty string hides it.
@@ -20,7 +22,7 @@
         titleAlign = 'center',
         supertitleAlign = 'center',
         headingLevel = null,
-        href = '/'
+        href = `${base}/`
     } = $props();
 
     const titleTag = $derived(headingLevel ? `h${headingLevel}` : 'div');
