@@ -48,6 +48,9 @@ html {
 
 body {
     min-height: 100%;
+    /* Sticky footer: the footer stays at the bottom of the window when content is short */
+    display: flex;
+    flex-direction: column;
     padding: 0.0em;
     margin: 0.0em;
     font-size: 1.6rem;
