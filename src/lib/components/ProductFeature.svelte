@@ -110,6 +110,7 @@
         padding: 1.5rem 1.6rem;
         color: #fff;
         background: var(--tertiary);
+        border-radius: 0.3rem;
         text-decoration: none;
         transition: background 0.2s;
     }
